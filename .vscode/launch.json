@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Run Musializer",
+            "type": "cppdbg",
+            "request": "launch",
+            // Point to the subfolder for the executable
+            "program": "${workspaceFolder}/musializer.exe",
+            "args": [],
+            "stopAtEntry": false,
+            // CWD must be the subfolder so LoadMusicStream can find the mp3
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "C:/msys64/ucrt64/bin/gdb.exe",
+            "preLaunchTask": "Build"
+        }
+    ]
+}

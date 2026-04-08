@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "gcc",
+            "args": [
+                "main.c", // gcc will look here relative to 'cwd'
+                "-o",
+                "musializer.exe",
+                "-IC:/raylib/raylib/src",
+                "-LC:/raylib/raylib/build/raylib",
+                "-lraylib",
+                "-lopengl32",
+                "-lgdi32",
+                "-lwinmm",
+                "-g" // Added for debugging support
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}" // Run inside the subfolder
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": "$gcc"
+        }
+    ]
+}
